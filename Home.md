@@ -10,4 +10,19 @@ The concept is really simple, an **open source** framework for developing websit
 
 ## What Is PHP Web Framework For?
 
+PHP Web Framework is designed for:
+
+* Alleviating the stress of implementing functionality that is common amongst websites
+* Creating websites using PHP in general
+* Managing a website in a professional manner without having to implement/create the manner itself
+
+## What Design Principles Underlie PHP Web Framework?
+
+PHP Web Framework is built on top of these core beliefs:
+
+* Ease of use
+* Providing common website functionality
+* Free & Open Source
+* Community Driven through collaboration and documented vlogging
+
 
